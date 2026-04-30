@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gesture Lock</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+ 
+  <div class="page-wrapper">
+    <div id="lock-icon" class="lock-icon">🔒</div>
+    <h1>Gesture Lock</h1>
+    <p class="tagline">Show the secret gesture to unlock the page</p>
+ 
+    <button id="start-btn" onclick="startCamera()">Start Camera</button>
+ 
+    <p id="status">Ready.</p>
+ 
+    <div id="webcam-container"></div>
+ 
+    <div id="gesture-display">
+      <span id="gesture-emoji">—</span>
+      <span id="gesture-label">Waiting for gesture…</span>
+    </div>
+ 
+    <div id="progress-bar-wrap">
+      <div id="progress-bar"></div>
+    </div>
+ 
+    <button id="unlock-btn" onclick="goToPage2()">
+      🔓 &nbsp; Enter Unlocked Page
+    </button>
+  </div>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
